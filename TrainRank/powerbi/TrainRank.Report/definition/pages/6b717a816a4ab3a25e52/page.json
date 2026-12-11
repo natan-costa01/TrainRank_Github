@@ -1,0 +1,100 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "6b717a816a4ab3a25e52",
+  "displayName": "Monitoramento Operacional",
+  "displayOption": "FitToPage",
+  "height": 900,
+  "width": 1600,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#121212'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#121212'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "11a9d0e649074ed7cbde",
+      "target": "9af17e8aaf966a1c5e64",
+      "type": "DataFilter"
+    },
+    {
+      "source": "11a9d0e649074ed7cbde",
+      "target": "7fa21a5f729cedb2a70a",
+      "type": "DataFilter"
+    },
+    {
+      "source": "11a9d0e649074ed7cbde",
+      "target": "c56edfd740b1098003e3",
+      "type": "DataFilter"
+    },
+    {
+      "source": "11a9d0e649074ed7cbde",
+      "target": "544a66d92cedd6d18be0",
+      "type": "DataFilter"
+    },
+    {
+      "source": "11a9d0e649074ed7cbde",
+      "target": "d7fc16d9c67e65ec0afb",
+      "type": "DataFilter"
+    },
+    {
+      "source": "11a9d0e649074ed7cbde",
+      "target": "d6b04a929a7d5ec0dba0",
+      "type": "DataFilter"
+    },
+    {
+      "source": "11a9d0e649074ed7cbde",
+      "target": "37ccbe48227f04d1d655",
+      "type": "DataFilter"
+    },
+    {
+      "source": "11a9d0e649074ed7cbde",
+      "target": "8560623130e5e6a634a9",
+      "type": "DataFilter"
+    }
+  ]
+}

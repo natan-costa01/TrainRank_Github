@@ -1,0 +1,86 @@
+{
+  "name": "TrainRank Dark",
+  "dataColors": [
+    "#FFCC00",
+    "#22C55E",
+    "#EF4444",
+    "#B3B3B3",
+    "#38BDF8",
+    "#A855F7"
+  ],
+  "background": "#121212",
+  "foreground": "#FFFFFF",
+  "tableAccent": "#FFCC00",
+  "good": "#22C55E",
+  "neutral": "#FFCC00",
+  "bad": "#EF4444",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#242424"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#333333"
+              }
+            },
+            "radius": 6
+          }
+        ],
+        "title": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "fontSize": 12
+          }
+        ],
+        "subTitle": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#B3B3B3"
+              }
+            },
+            "fontSize": 10
+          }
+        ]
+      }
+    },
+    "cardVisual": {
+      "*": {
+        "calloutValue": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFCC00"
+              }
+            }
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#B3B3B3"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

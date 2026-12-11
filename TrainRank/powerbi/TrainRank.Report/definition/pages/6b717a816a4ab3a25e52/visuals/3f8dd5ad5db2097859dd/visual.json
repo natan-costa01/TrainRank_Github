@@ -1,0 +1,269 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "3f8dd5ad5db2097859dd",
+  "position": {
+    "x": 15.517241379310343,
+    "y": 216.13300492610836,
+    "z": 1001,
+    "height": 668.3497536945813,
+    "width": 872.29064039408865,
+    "tabOrder": 1001
+  },
+  "visual": {
+    "visualType": "railTwinVisual05262F96C75A4BE89CC5D142FF8F8CE1",
+    "query": {
+      "queryState": {
+        "vagao": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Operacao"
+                    }
+                  },
+                  "Property": "ID_Vagao"
+                }
+              },
+              "queryRef": "Operacao.ID_Vagao",
+              "nativeQueryRef": "ID_Vagao"
+            }
+          ]
+        },
+        "temperatura": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Operacao"
+                    }
+                  },
+                  "Property": "Temperatura Média"
+                }
+              },
+              "queryRef": "Operacao.Temperatura Média",
+              "nativeQueryRef": "Temperatura Média"
+            }
+          ]
+        },
+        "disponibilidade": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Operacao"
+                    }
+                  },
+                  "Property": "Disponibilidade Média"
+                }
+              },
+              "queryRef": "Operacao.Disponibilidade Média",
+              "nativeQueryRef": "Disponibilidade Média"
+            }
+          ]
+        },
+        "horas": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Operacao"
+                    }
+                  },
+                  "Property": "Total de Horas"
+                }
+              },
+              "queryRef": "Operacao.Total de Horas",
+              "nativeQueryRef": "Total de Horas"
+            }
+          ]
+        },
+        "quilometragem": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Operacao"
+                    }
+                  },
+                  "Property": "Total de Quilometragem"
+                }
+              },
+              "queryRef": "Operacao.Total de Quilometragem",
+              "nativeQueryRef": "Total de Quilometragem"
+            }
+          ]
+        },
+        "falhas": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Operacao"
+                    }
+                  },
+                  "Property": "Total de Falhas"
+                }
+              },
+              "queryRef": "Operacao.Total de Falhas",
+              "nativeQueryRef": "Total de Falhas"
+            }
+          ]
+        },
+        "energia": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Operacao"
+                    }
+                  },
+                  "Property": "Total de Energia"
+                }
+              },
+              "queryRef": "Operacao.Total de Energia",
+              "nativeQueryRef": "Total de Energia"
+            }
+          ]
+        },
+        "custo": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Operacao"
+                    }
+                  },
+                  "Property": "Total de Custo"
+                }
+              },
+              "queryRef": "Operacao.Total de Custo",
+              "nativeQueryRef": "Total de Custo"
+            }
+          ]
+        },
+        "dataReferencia": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Operacao"
+                    }
+                  },
+                  "Property": "Última Data"
+                }
+              },
+              "queryRef": "Operacao.Última Data",
+              "nativeQueryRef": "Última Data"
+            }
+          ]
+        },
+        "ultimaManutencao": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Operacao"
+                    }
+                  },
+                  "Property": "Última Manutenção"
+                }
+              },
+              "queryRef": "Operacao.Última Manutenção",
+              "nativeQueryRef": "Última Manutenção"
+            }
+          ]
+        },
+        "status": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Operacao"
+                    }
+                  },
+                  "Property": "Status na Última Data"
+                }
+              },
+              "queryRef": "Operacao.Status na Última Data",
+              "nativeQueryRef": "Status na Última Data"
+            }
+          ]
+        },
+        "proximaManutencao": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Operacao"
+                    }
+                  },
+                  "Property": "Próxima Manutenção"
+                }
+              },
+              "queryRef": "Operacao.Próxima Manutenção",
+              "nativeQueryRef": "Próxima Manutenção"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Operacao"
+                  }
+                },
+                "Property": "Última Data"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

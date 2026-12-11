@@ -1,0 +1,202 @@
+table Operacao
+	lineageTag: 00e0715c-b5e5-4388-9cd2-bded0b43adaf
+
+	measure 'Total de Vagões' = DISTINCTCOUNT(Operacao[ID_Vagao])
+		formatString: #,0
+
+	measure 'Temperatura Média' = AVERAGE(Operacao[Temperatura])
+		formatString: #,0.00
+
+	measure 'Disponibilidade Média' = AVERAGE(Operacao[Disponibilidade])
+		formatString: 0.00%
+
+	measure 'Total de Horas' = SUM(Operacao[Horas_Operacao])
+		formatString: #,0.0
+
+	measure 'Total de Quilometragem' = SUM(Operacao[Quilometragem])
+		formatString: #,0.0
+
+	measure 'Total de Falhas' = SUM(Operacao[Falhas_Registradas])
+		formatString: #,0
+
+	measure 'Total de Energia' = SUM(Operacao[Consumo_Energia_kWh])
+		formatString: #,0.00
+
+	measure 'Total de Custo' = SUM(Operacao[Custo_Manutencao])
+		formatString: "R$ "#,0.00;-"R$ "#,0.00;"R$ "0.00
+
+	measure 'Última Data' = MAX(Operacao[Data_Referencia])
+		formatString: dd/MM/yyyy
+
+	measure 'Status na Última Data' =
+			VAR DataFinal = [Última Data]
+			RETURN CALCULATE(SELECTEDVALUE(Operacao[Status], "Múltiplos"), Operacao[Data_Referencia] = DataFinal)
+
+	measure 'Última Manutenção' =
+			VAR DataFinal = [Última Data]
+			RETURN CALCULATE(MAX(Operacao[Ultima_Manutencao]), Operacao[Data_Referencia] = DataFinal)
+		formatString: dd/MM/yyyy
+
+	measure 'Próxima Manutenção' =
+			VAR DataFinal = [Última Data]
+			RETURN CALCULATE(MIN(Operacao[Proxima_Manutencao]), Operacao[Data_Referencia] = DataFinal)
+		formatString: dd/MM/yyyy
+
+	column ID_Registro
+		dataType: int64
+		formatString: 0
+		lineageTag: 49e3c650-69f2-48bf-b31a-bf9421dbb4d8
+		summarizeBy: sum
+		sourceColumn: ID_Registro
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_Vagao
+		dataType: string
+		lineageTag: 541cb694-4bff-4cca-ad64-81586d9bf680
+		summarizeBy: none
+		sourceColumn: ID_Vagao
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_Composicao
+		dataType: string
+		lineageTag: 5bb1d907-5d1b-4f50-93a6-ff95368ae1c6
+		summarizeBy: none
+		sourceColumn: ID_Composicao
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tipo_Vagao
+		dataType: string
+		lineageTag: 889d6f6d-4eb6-4807-874d-3ed94dac3f17
+		summarizeBy: none
+		sourceColumn: Tipo_Vagao
+
+		annotation SummarizationSetBy = Automatic
+
+	column Data_Referencia
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: 25eca3b0-724b-44bf-a706-dcb0e5e378ef
+		summarizeBy: sum
+		sourceColumn: Data_Referencia
+
+		annotation SummarizationSetBy = Automatic
+
+	column Status
+		dataType: string
+		lineageTag: ee736b3c-d622-4f93-a419-d61b11be8796
+		summarizeBy: none
+		sourceColumn: Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column Temperatura
+		dataType: double
+		lineageTag: dcc4c1d3-6af1-4cb9-8a8c-ff4205d4612b
+		summarizeBy: sum
+		sourceColumn: Temperatura
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Disponibilidade
+		dataType: double
+		lineageTag: 06944f9b-3fce-4aa4-aff1-813f382b83db
+		summarizeBy: sum
+		sourceColumn: Disponibilidade
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Horas_Operacao
+		dataType: double
+		lineageTag: eaca736f-ecde-4b02-998c-2851351185a5
+		summarizeBy: sum
+		sourceColumn: Horas_Operacao
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Quilometragem
+		dataType: double
+		lineageTag: 3fc33d9c-6a2b-42dd-b7c6-315957d047cb
+		summarizeBy: sum
+		sourceColumn: Quilometragem
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Falhas_Registradas
+		dataType: int64
+		formatString: 0
+		lineageTag: 16144c5a-7682-4cc2-81ce-3025dfc010db
+		summarizeBy: sum
+		sourceColumn: Falhas_Registradas
+
+		annotation SummarizationSetBy = Automatic
+
+	column Consumo_Energia_kWh
+		dataType: double
+		lineageTag: aff75400-1dcd-44e3-9669-ed8b5c920609
+		summarizeBy: sum
+		sourceColumn: Consumo_Energia_kWh
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Custo_Manutencao
+		dataType: double
+		lineageTag: e20423e8-2d9d-4770-b751-b2207657d848
+		summarizeBy: sum
+		sourceColumn: Custo_Manutencao
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Ultima_Manutencao
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: dff34879-c839-422d-87b5-65aa0723462f
+		summarizeBy: sum
+		sourceColumn: Ultima_Manutencao
+
+		annotation SummarizationSetBy = Automatic
+
+	column Proxima_Manutencao
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: 76a4d9c3-0c2f-4620-bf7f-09bfe9f6a80c
+		summarizeBy: sum
+		sourceColumn: Proxima_Manutencao
+
+		annotation SummarizationSetBy = Automatic
+
+	column Natureza_Dados
+		dataType: string
+		lineageTag: 1006d576-b35a-4d1d-a2be-82ee96fecf2f
+		summarizeBy: none
+		sourceColumn: Natureza_Dados
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Operacao = m
+		mode: import
+		source =
+				let
+				    Fonte = Excel.Workbook(File.Contents("C:\TrainRank\data\RailTwin3D_Base_Ficticia.xlsx"), null, true),
+				    Operacao_Sheet = Fonte{[Item="Operacao",Kind="Sheet"]}[Data],
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Operacao_Sheet, [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"ID_Registro", Int64.Type}, {"ID_Vagao", type text}, {"ID_Composicao", type text}, {"Tipo_Vagao", type text}, {"Data_Referencia", type date}, {"Status", type text}, {"Temperatura", type number}, {"Disponibilidade", type number}, {"Horas_Operacao", type number}, {"Quilometragem", type number}, {"Falhas_Registradas", Int64.Type}, {"Consumo_Energia_kWh", type number}, {"Custo_Manutencao", type number}, {"Ultima_Manutencao", type date}, {"Proxima_Manutencao", type date}, {"Natureza_Dados", type text}})
+				in
+				    #"Tipo Alterado"
+
+	annotation PBI_ResultType = Table
+

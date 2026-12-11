@@ -1,0 +1,181 @@
+{
+    "dataRoles": [
+        {
+            "displayName": "Vagão",
+            "name": "vagao",
+            "kind": "Grouping"
+        },
+        {
+            "displayName": "Temperatura Média (°C)",
+            "name": "temperatura",
+            "kind": "Measure"
+        },
+        {
+            "displayName": "Disponibilidade Média",
+            "name": "disponibilidade",
+            "kind": "Measure"
+        },
+        {
+            "displayName": "Total de Horas",
+            "name": "horas",
+            "kind": "Measure"
+        },
+        {
+            "displayName": "Total de Quilometragem (km)",
+            "name": "quilometragem",
+            "kind": "Measure"
+        },
+        {
+            "displayName": "Total de Falhas",
+            "name": "falhas",
+            "kind": "Measure"
+        },
+        {
+            "displayName": "Total de Energia (kWh)",
+            "name": "energia",
+            "kind": "Measure"
+        },
+        {
+            "displayName": "Total de Custo (R$)",
+            "name": "custo",
+            "kind": "Measure"
+        },
+        {
+            "displayName": "Última Data",
+            "name": "dataReferencia",
+            "kind": "Measure"
+        },
+        {
+            "displayName": "Status na Última Data",
+            "name": "status",
+            "kind": "Measure"
+        },
+        {
+            "displayName": "Última Manutenção",
+            "name": "ultimaManutencao",
+            "kind": "Measure"
+        },
+        {
+            "displayName": "Próxima Manutenção",
+            "name": "proximaManutencao",
+            "kind": "Measure"
+        }
+    ],
+    "dataViewMappings": [
+        {
+            "conditions": [
+                {
+                    "vagao": {
+                        "max": 1
+                    },
+                    "temperatura": {
+                        "max": 1
+                    },
+                    "disponibilidade": {
+                        "max": 1
+                    },
+                    "horas": {
+                        "max": 1
+                    },
+                    "quilometragem": {
+                        "max": 1
+                    },
+                    "falhas": {
+                        "max": 1
+                    },
+                    "energia": {
+                        "max": 1
+                    },
+                    "custo": {
+                        "max": 1
+                    },
+                    "dataReferencia": {
+                        "max": 1
+                    },
+                    "status": {
+                        "max": 1
+                    },
+                    "ultimaManutencao": {
+                        "max": 1
+                    },
+                    "proximaManutencao": {
+                        "max": 1
+                    }
+                }
+            ],
+            "categorical": {
+                "categories": {
+                    "for": {
+                        "in": "vagao"
+                    },
+                    "dataReductionAlgorithm": {
+                        "top": {
+                            "count": 100
+                        }
+                    }
+                },
+                "values": {
+                    "select": [
+                        {
+                            "bind": {
+                                "to": "temperatura"
+                            }
+                        },
+                        {
+                            "bind": {
+                                "to": "disponibilidade"
+                            }
+                        },
+                        {
+                            "bind": {
+                                "to": "horas"
+                            }
+                        },
+                        {
+                            "bind": {
+                                "to": "quilometragem"
+                            }
+                        },
+                        {
+                            "bind": {
+                                "to": "falhas"
+                            }
+                        },
+                        {
+                            "bind": {
+                                "to": "energia"
+                            }
+                        },
+                        {
+                            "bind": {
+                                "to": "custo"
+                            }
+                        },
+                        {
+                            "bind": {
+                                "to": "dataReferencia"
+                            }
+                        },
+                        {
+                            "bind": {
+                                "to": "status"
+                            }
+                        },
+                        {
+                            "bind": {
+                                "to": "ultimaManutencao"
+                            }
+                        },
+                        {
+                            "bind": {
+                                "to": "proximaManutencao"
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "objects": {},
+    "privileges": []
+}

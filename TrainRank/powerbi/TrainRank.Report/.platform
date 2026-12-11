@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "TrainRank"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "1d1bedc6-5f9c-454a-af48-dd78aa6534f5"
+  }
+}

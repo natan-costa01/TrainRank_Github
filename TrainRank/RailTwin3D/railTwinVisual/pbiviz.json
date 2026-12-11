@@ -1,0 +1,26 @@
+{
+    "visual": {
+        "name": "railTwinVisual",
+        "displayName": "RailTwin 3D",
+        "guid": "railTwinVisual05262F96C75A4BE89CC5D142FF8F8CE1",
+        "visualClassName": "Visual",
+        "version": "1.0.0.12",
+        "description": "Visual tridimensional interativo para monitoramento ferroviário integrado ao Power BI.",
+        "supportUrl": "https://github.com/natan-costa01",
+        "gitHubUrl": "https://github.com/natan-costa01"
+    },
+    "apiVersion": "5.11.1",
+    "author": {
+        "name": "Natan Silva da Costa",
+        "email": "silvacnatan@gmail.com"
+    },
+    "assets": {
+        "icon": "assets/icon.png"
+    },
+    "externalJS": null,
+    "style": "style/visual.less",
+    "capabilities": "capabilities.json",
+    "dependencies": null,
+    "stringResources": [],
+    "version": "1.0.0.12"
+}
